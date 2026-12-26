@@ -1,0 +1,8 @@
+# Core dependencies for PSP Metal Gear AC!D 1 & 2 localization toolchains
+pycdlib>=1.14.0
+Pillow>=10.0.0
+numpy>=1.26.0
+
+# Optional: high-density DEFLATE/zlib fitting for fixed-LBA ISO gap budgets (MGA2 fit_sample.py / MGA1 --zopfli)
+# Install manually only when needed:
+#   pip install zopfli

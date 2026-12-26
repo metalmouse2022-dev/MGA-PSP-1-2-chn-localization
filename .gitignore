@@ -1,0 +1,70 @@
+# Game binaries, disc images, and extracted assets
+*.iso
+*.cso
+*.chd
+*.bin
+*.elf
+*.prx
+*.sfo
+*.zar
+*.dar
+*.gcx
+*.fcx
+*.txp
+*.qar
+*.rlc
+*.row
+*.pmf
+*.at3
+
+# Fonts and media assets
+*.ttf
+*.otf
+*.ttc
+*.bdf
+*.hex
+*.kbitx
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.mp4
+*.mkv
+*.wav
+*.mp3
+
+# Compiled binaries and vendor wheels
+*.pyd
+*.dll
+*.so
+*.dylib
+*.exe
+*.whl
+
+# Local workspaces, backups, logs, and private files
+work/
+original/
+output/
+backup/
+translations/
+reference/
+reports/
+.private/
+.env
+.env.*
+*.log
+*.bak
+*.partial
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS files
+Thumbs.db
+.DS_Store
